@@ -1,0 +1,17 @@
+{
+  "name": "八橙科技 ORANGES TECH",
+  "short_name": "八橙科技",
+  "description": "帮世界剪掉一点无趣",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff7ee",
+  "theme_color": "#ff7a24",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

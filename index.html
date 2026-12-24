@@ -1,1295 +1,482 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>广州三曜电商有限公司 — MENSURE 男士精密理容</title>
-<meta name="description" content="广州三曜电商有限公司旗下品牌 MENSURE，以精密工艺与都市设计重新定义男士理容体验。">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Rajdhani:wght@500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
-<style>
-/* ══════════════════════════════════════════
-   MENSURE — Design System
-   ══════════════════════════════════════════ */
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>八橙科技｜帮世界剪掉一点无趣</title>
+  <meta name="description" content="八橙科技（广州）有限公司成立于 2016 年，是一家面向全球的专业电动刀剪品牌商。旗下 SUPRENT 以高性能、设计感与真实体验，让每一次修剪更利落、更有趣。">
+  <meta name="keywords" content="八橙科技,ORANGES,电动刀剪,理发器,SUPRENT,速浦刃,个护电器,广州">
+  <meta name="author" content="八橙科技（广州）有限公司">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="theme-color" id="theme-color" content="#fff7ee">
+  <link rel="canonical" href="https://jiaduyin.github.io/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
 
-:root {
-  /* Palette */
-  --obsidian:       #0C0E10;
-  --forged-steel:   #191C1F;
-  --gunmetal:       #23272C;
-  --machine-gray:   #8B969E;
-  --burnished-brass:#C8966A;
-  --brass-light:    #DEB887;
-  --marble-stone:   #ECE7E0;
-  --pure-white:     #FAFAF8;
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="八橙科技">
+  <meta property="og:title" content="八橙科技｜帮世界剪掉一点无趣">
+  <meta property="og:description" content="从广州出发，以刀头、马达与整机体验的持续创新，把更利落、更好用的电动刀剪带到全球。">
+  <meta property="og:url" content="https://jiaduyin.github.io/">
+  <meta property="og:image" content="https://jiaduyin.github.io/assets/product-2.jpg">
+  <meta property="og:image:alt" content="SUPRENT 7500 RPM 无线理发器套装">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="八橙科技｜帮世界剪掉一点无趣">
+  <meta name="twitter:description" content="面向全球的专业电动刀剪品牌商，让每一次修剪更利落、更有趣。">
+  <meta name="twitter:image" content="https://jiaduyin.github.io/assets/product-2.jpg">
 
-  /* Type Scale */
-  --text-xs: 0.75rem;
-  --text-sm: 0.875rem;
-  --text-base: 1rem;
-  --text-lg: 1.125rem;
-  --text-xl: 1.25rem;
-  --text-2xl: 1.5rem;
-  --text-3xl: clamp(2rem, 4vw, 3.25rem);
-  --text-4xl: clamp(2.75rem, 6vw, 4.5rem);
-  --text-hero: clamp(3.25rem, 8vw, 6rem);
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var theme = "light";
+      try {
+        var saved = localStorage.getItem("bacheng-theme");
+        theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      } catch (error) {}
+      root.dataset.theme = theme;
+      root.classList.add("js");
+    })();
+  </script>
 
-  /* Spacing */
-  --space-xs: 0.5rem;
-  --space-sm: 0.75rem;
-  --space-md: 1rem;
-  --space-lg: 1.5rem;
-  --space-xl: 2rem;
-  --space-2xl: 3rem;
-  --space-3xl: 5rem;
-  --space-4xl: 8rem;
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 
-  /* Motion */
-  --ease-out-expo: cubic-bezier(0.19, 1, 0.22, 1);
-  --ease-in-out: cubic-bezier(0.76, 0, 0.24, 1);
-  --duration-fast: 200ms;
-  --duration-base: 400ms;
-  --duration-slow: 700ms;
-
-  /* Layout */
-  --max-width: 1280px;
-  --nav-h: 4rem;
-}
-
-/* ══════════════════════════════════════════
-   RESET & BASE
-   ══════════════════════════════════════════ */
-
-*, *::before, *::after {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
-html {
-  scroll-behavior: smooth;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-body {
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-  font-weight: 400;
-  font-size: var(--text-base);
-  line-height: 1.7;
-  color: var(--machine-gray);
-  background: var(--obsidian);
-  overflow-x: hidden;
-}
-
-a { color: inherit; text-decoration: none; }
-img { display: block; max-width: 100%; }
-ul { list-style: none; }
-
-/* Focus */
-:focus-visible {
-  outline: 2px solid var(--burnished-brass);
-  outline-offset: 3px;
-}
-
-/* Selection */
-::selection {
-  background: var(--burnished-brass);
-  color: var(--obsidian);
-}
-
-/* ══════════════════════════════════════════
-   TYPOGRAPHY UTILITIES
-   ══════════════════════════════════════════ */
-
-.display, .hero-title {
-  font-family: 'Rajdhani', sans-serif;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.02em;
-  line-height: 0.95;
-  color: var(--pure-white);
-}
-
-.hero-title {
-  font-size: var(--text-hero);
-}
-
-.section-label {
-  font-family: 'Share Tech Mono', monospace;
-  font-size: var(--text-xs);
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  color: var(--burnished-brass);
-}
-
-.spec {
-  font-family: 'Share Tech Mono', monospace;
-  font-size: var(--text-sm);
-  color: var(--burnished-brass);
-  letter-spacing: 0.05em;
-}
-
-/* ══════════════════════════════════════════
-   NAVIGATION
-   ══════════════════════════════════════════ */
-
-.nav {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  z-index: 100;
-  height: var(--nav-h);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 0 var(--space-2xl);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  background: rgba(12, 14, 16, 0.75);
-  border-bottom: 1px solid rgba(255,255,255,0.04);
-  transition: background var(--duration-base);
-}
-
-.nav-brand {
-  display: flex;
-  align-items: center;
-  gap: var(--space-sm);
-}
-
-.nav-logo {
-  font-family: 'Rajdhani', sans-serif;
-  font-weight: 700;
-  font-size: var(--text-xl);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--pure-white);
-}
-
-.nav-logo span {
-  color: var(--burnished-brass);
-}
-
-.nav-links {
-  display: flex;
-  gap: var(--space-2xl);
-  align-items: center;
-}
-
-.nav-links a {
-  font-size: var(--text-sm);
-  font-weight: 500;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--machine-gray);
-  transition: color var(--duration-fast);
-  position: relative;
-}
-
-.nav-links a::after {
-  content: '';
-  position: absolute;
-  bottom: -4px;
-  left: 0;
-  width: 0;
-  height: 1px;
-  background: var(--burnished-brass);
-  transition: width var(--ease-out-expo) var(--duration-base);
-}
-
-.nav-links a:hover,
-.nav-links a:focus-visible {
-  color: var(--pure-white);
-}
-
-.nav-links a:hover::after,
-.nav-links a:focus-visible::after {
-  width: 100%;
-}
-
-/* Mobile menu */
-.nav-toggle {
-  display: none;
-  flex-direction: column;
-  gap: 5px;
-  cursor: pointer;
-  background: none;
-  border: none;
-  padding: var(--space-xs);
-}
-
-.nav-toggle span {
-  display: block;
-  width: 24px;
-  height: 1.5px;
-  background: var(--pure-white);
-  transition: transform var(--ease-out-expo) var(--duration-base);
-}
-
-@media (max-width: 768px) {
-  .nav { padding: 0 var(--space-lg); }
-  .nav-links { display: none; }
-  .nav-toggle { display: flex; }
-  .nav-links.open {
-    display: flex;
-    flex-direction: column;
-    position: absolute;
-    top: var(--nav-h);
-    left: 0;
-    right: 0;
-    background: rgba(12, 14, 16, 0.95);
-    backdrop-filter: blur(16px);
-    padding: var(--space-xl);
-    gap: var(--space-lg);
-    border-bottom: 1px solid rgba(255,255,255,0.04);
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "八橙科技（广州）有限公司",
+    "alternateName": ["八橙科技", "ORANGES TECH"],
+    "url": "https://jiaduyin.github.io/",
+    "logo": "https://jiaduyin.github.io/assets/favicon.svg",
+    "foundingDate": "2016",
+    "slogan": "百变刀剪，美好多一点",
+    "description": "面向全球的专业电动刀剪品牌商，围绕刀头、马达、电路板与整机体验持续研发。",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "广州",
+      "addressRegion": "广东",
+      "addressCountry": "CN"
+    },
+    "brand": {
+      "@type": "Brand",
+      "name": "SUPRENT",
+      "slogan": "极致性能，魅力表达"
+    },
+    "sameAs": [
+      "https://www.8-oranges.com/",
+      "https://www.suprent.com/"
+    ]
   }
-}
-
-/* ══════════════════════════════════════════
-   HERO
-   ══════════════════════════════════════════ */
-
-.hero {
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  padding: var(--space-4xl) var(--space-2xl) var(--space-3xl);
-  background:
-    radial-gradient(ellipse 80% 60% at 50% 40%, rgba(200,150,106,0.06) 0%, transparent 70%),
-    radial-gradient(ellipse 60% 40% at 80% 20%, rgba(200,150,106,0.03) 0%, transparent 60%),
-    var(--obsidian);
-  position: relative;
-  overflow: hidden;
-}
-
-/* The Machined Edge — signature element */
-.hero::before {
-  content: '';
-  position: absolute;
-  top: 50%;
-  left: 0;
-  right: 0;
-  height: 1px;
-  background: linear-gradient(
-    90deg,
-    transparent 0%,
-    rgba(200,150,106,0.3) 20%,
-    var(--burnished-brass) 50%,
-    rgba(200,150,106,0.3) 80%,
-    transparent 100%
-  );
-  animation: bladeEdge 4s var(--ease-in-out) infinite;
-  opacity: 0.4;
-}
-
-@keyframes bladeEdge {
-  0%, 100% { transform: scaleX(0.7); opacity: 0.2; }
-  50% { transform: scaleX(1); opacity: 0.5; }
-}
-
-.hero-content {
-  max-width: var(--max-width);
-  margin: 0 auto;
-  width: 100%;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: var(--space-3xl);
-  align-items: center;
-  position: relative;
-  z-index: 1;
-}
-
-.hero-text {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-xl);
-}
-
-.hero-kicker {
-  display: flex;
-  align-items: center;
-  gap: var(--space-md);
-}
-
-.hero-kicker::before {
-  content: '';
-  width: 2rem;
-  height: 1px;
-  background: var(--burnished-brass);
-}
-
-.hero-title {
-  max-width: 14ch;
-}
-
-.hero-title em {
-  font-style: normal;
-  color: var(--burnished-brass);
-  position: relative;
-}
-
-.hero-desc {
-  font-size: var(--text-lg);
-  font-weight: 300;
-  line-height: 1.8;
-  color: rgba(139,150,158,0.8);
-  max-width: 42ch;
-}
-
-.hero-stats {
-  display: flex;
-  gap: var(--space-2xl);
-  margin-top: var(--space-md);
-}
-
-.hero-stat-value {
-  font-family: 'Rajdhani', sans-serif;
-  font-size: var(--text-3xl);
-  font-weight: 700;
-  color: var(--pure-white);
-  line-height: 1;
-}
-
-.hero-stat-label {
-  font-size: var(--text-xs);
-  color: var(--machine-gray);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  margin-top: var(--space-xs);
-}
-
-/* Hero Visual */
-.hero-visual {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.hero-orb {
-  width: 28rem;
-  height: 28rem;
-  max-width: 70vw;
-  max-height: 70vw;
-  border-radius: 50%;
-  background:
-    radial-gradient(circle at 35% 35%, rgba(200,150,106,0.12) 0%, transparent 50%),
-    radial-gradient(circle at center, rgba(25,28,31,0.8) 0%, transparent 100%);
-  border: 1px solid rgba(200,150,106,0.15);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  animation: orbFloat 8s var(--ease-in-out) infinite;
-  position: relative;
-}
-
-@keyframes orbFloat {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-12px); }
-}
-
-.hero-orb-text {
-  font-family: 'Rajdhani', sans-serif;
-  font-size: var(--text-3xl);
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.3em;
-  color: var(--burnished-brass);
-  text-align: center;
-  line-height: 1.2;
-}
-
-.hero-orb-text small {
-  display: block;
-  font-size: var(--text-xs);
-  letter-spacing: 0.6em;
-  color: var(--machine-gray);
-  margin-top: var(--space-xs);
-}
-
-/* blade-cut patterns around the orb */
-.hero-orb::before,
-.hero-orb::after {
-  content: '';
-  position: absolute;
-  border-radius: 50%;
-  border: 1px solid rgba(200,150,106,0.08);
-  animation: orbitExpand 6s var(--ease-in-out) infinite;
-}
-
-.hero-orb::before {
-  width: 110%;
-  height: 110%;
-}
-
-.hero-orb::after {
-  width: 120%;
-  height: 120%;
-  animation-delay: 2s;
-}
-
-@keyframes orbitExpand {
-  0%, 100% { opacity: 0.3; transform: scale(1); }
-  50% { opacity: 0.7; transform: scale(1.02); }
-}
-
-@media (max-width: 768px) {
-  .hero { padding: 6rem var(--space-lg) var(--space-3xl); }
-  .hero-content {
-    grid-template-columns: 1fr;
-    gap: var(--space-2xl);
-  }
-  .hero-orb {
-    width: 14rem;
-    height: 14rem;
-    max-width: 60vw;
-    max-height: 60vw;
-  }
-  .hero-stats {
-    gap: var(--space-xl);
-    flex-wrap: wrap;
-  }
-}
-
-/* ══════════════════════════════════════════
-   SECTION COMMONS
-   ══════════════════════════════════════════ */
-
-.section {
-  padding: var(--space-4xl) var(--space-2xl);
-}
-
-.section-header {
-  max-width: var(--max-width);
-  margin: 0 auto var(--space-3xl);
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: var(--space-lg);
-  flex-wrap: wrap;
-}
-
-.section-title {
-  font-family: 'Rajdhani', sans-serif;
-  font-size: var(--text-3xl);
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.02em;
-  line-height: 1;
-  color: var(--pure-white);
-}
-
-.section-subtitle {
-  font-size: var(--text-sm);
-  color: var(--machine-gray);
-  max-width: 36ch;
-  font-weight: 300;
-}
-
-/* ══════════════════════════════════════════
-   PRODUCTS
-   ══════════════════════════════════════════ */
-
-.products-section {
-  background: var(--forged-steel);
-}
-
-.products-grid {
-  max-width: var(--max-width);
-  margin: 0 auto;
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: var(--space-lg);
-}
-
-.product-card {
-  background: var(--obsidian);
-  border: 1px solid rgba(255,255,255,0.04);
-  padding: var(--space-2xl);
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-lg);
-  position: relative;
-  overflow: hidden;
-  transition: border-color var(--duration-base), transform var(--ease-out-expo) var(--duration-base);
-  cursor: default;
-}
-
-.product-card:hover,
-.product-card:focus-within {
-  border-color: rgba(200,150,106,0.25);
-  transform: translateY(-4px);
-}
-
-/* Blade-pattern geometric accent per card */
-.product-card::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  right: 0;
-  width: 120px;
-  height: 120px;
-  opacity: 0;
-  transition: opacity var(--ease-out-expo) var(--duration-slow);
-  pointer-events: none;
-}
-
-.product-card:nth-child(1)::before {
-  /* Foil shaver: concentric circles */
-  background:
-    radial-gradient(circle at 65% 35%, transparent 8px, rgba(200,150,106,0.12) 8px, rgba(200,150,106,0.12) 9px, transparent 9px),
-    radial-gradient(circle at 65% 35%, transparent 22px, rgba(200,150,106,0.08) 22px, rgba(200,150,106,0.08) 23px, transparent 23px),
-    radial-gradient(circle at 65% 35%, transparent 36px, rgba(200,150,106,0.05) 36px, rgba(200,150,106,0.05) 37px, transparent 37px);
-}
-
-.product-card:nth-child(2)::before {
-  /* Rotary shaver: offset circle grid */
-  background:
-    radial-gradient(circle at 50% 30%, rgba(200,150,106,0.15) 3px, transparent 3px),
-    radial-gradient(circle at 72% 30%, rgba(200,150,106,0.15) 3px, transparent 3px),
-    radial-gradient(circle at 61% 50%, rgba(200,150,106,0.15) 3px, transparent 3px),
-    radial-gradient(circle at 50% 70%, rgba(200,150,106,0.1) 3px, transparent 3px),
-    radial-gradient(circle at 72% 70%, rgba(200,150,106,0.1) 3px, transparent 3px);
-}
-
-.product-card:nth-child(3)::before {
-  /* Hair clipper: zigzag teeth pattern */
-  background:
-    linear-gradient(135deg, transparent 45%, rgba(200,150,106,0.1) 45%, rgba(200,150,106,0.1) 48%, transparent 48%),
-    linear-gradient(135deg, transparent 38%, rgba(200,150,106,0.1) 38%, rgba(200,150,106,0.1) 41%, transparent 41%),
-    linear-gradient(135deg, transparent 52%, rgba(200,150,106,0.08) 52%, rgba(200,150,106,0.08) 55%, transparent 55%),
-    linear-gradient(135deg, transparent 31%, rgba(200,150,106,0.08) 31%, rgba(200,150,106,0.08) 34%, transparent 34%);
-}
-
-.product-card:nth-child(4)::before {
-  /* Electric shaver: floating head arcs */
-  background:
-    radial-gradient(ellipse 80% 40% at 50% 30%, rgba(200,150,106,0.12) 0%, transparent 60%),
-    radial-gradient(ellipse 30% 60% at 40% 50%, rgba(200,150,106,0.08) 0%, transparent 50%),
-    radial-gradient(ellipse 30% 60% at 60% 50%, rgba(200,150,106,0.08) 0%, transparent 50%);
-}
-
-.product-card:hover::before,
-.product-card:focus-within::before {
-  opacity: 1;
-}
-
-.product-number {
-  font-family: 'Share Tech Mono', monospace;
-  font-size: var(--text-xs);
-  color: var(--burnished-brass);
-  letter-spacing: 0.2em;
-}
-
-.product-name {
-  font-family: 'Rajdhani', sans-serif;
-  font-size: var(--text-2xl);
-  font-weight: 600;
-  color: var(--pure-white);
-  text-transform: uppercase;
-  letter-spacing: 0.03em;
-  line-height: 1.15;
-}
-
-.product-features {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-sm);
-  flex: 1;
-}
-
-.product-feature {
-  font-size: var(--text-sm);
-  color: var(--machine-gray);
-  line-height: 1.6;
-  padding-left: var(--space-lg);
-  position: relative;
-  font-weight: 300;
-}
-
-.product-feature::before {
-  content: '';
-  position: absolute;
-  left: 0;
-  top: 0.65em;
-  width: 8px;
-  height: 1px;
-  background: var(--burnished-brass);
-  transition: width var(--ease-out-expo) var(--duration-base);
-}
-
-.product-card:hover .product-feature::before {
-  width: 16px;
-}
-
-.product-meta {
-  display: flex;
-  gap: var(--space-lg);
-  padding-top: var(--space-md);
-  border-top: 1px solid rgba(255,255,255,0.05);
-  flex-wrap: wrap;
-}
-
-.product-meta-item {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-}
-
-.product-meta-value {
-  font-family: 'Share Tech Mono', monospace;
-  font-size: var(--text-sm);
-  color: var(--burnished-brass);
-}
-
-.product-meta-label {
-  font-size: var(--text-xs);
-  color: var(--machine-gray);
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-}
-
-@media (max-width: 768px) {
-  .section { padding: var(--space-3xl) var(--space-lg); }
-  .products-grid {
-    grid-template-columns: 1fr;
-  }
-  .product-card {
-    padding: var(--space-xl);
-  }
-}
-
-/* ══════════════════════════════════════════
-   ABOUT — BRAND STORY
-   ══════════════════════════════════════════ */
-
-.about-section {
-  background: var(--obsidian);
-  position: relative;
-  overflow: hidden;
-}
-
-.about-section::before {
-  content: '';
-  position: absolute;
-  top: -50%;
-  right: -30%;
-  width: 80%;
-  height: 200%;
-  background:
-    radial-gradient(ellipse at center, rgba(200,150,106,0.03) 0%, transparent 70%);
-  pointer-events: none;
-}
-
-.about-grid {
-  max-width: var(--max-width);
-  margin: 0 auto;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: var(--space-4xl);
-  align-items: center;
-  position: relative;
-  z-index: 1;
-}
-
-.about-label {
-  display: inline-block;
-  margin-bottom: var(--space-lg);
-}
-
-.about-title {
-  font-family: 'Rajdhani', sans-serif;
-  font-size: var(--text-3xl);
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.02em;
-  line-height: 1;
-  color: var(--pure-white);
-  margin-bottom: var(--space-xl);
-}
-
-.about-text {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-md);
-}
-
-.about-text p {
-  font-size: var(--text-base);
-  line-height: 1.9;
-  color: rgba(139,150,158,0.85);
-  font-weight: 300;
-  max-width: 48ch;
-}
-
-.about-text p strong {
-  color: var(--burnished-brass);
-  font-weight: 500;
-}
-
-/* Brand values */
-.about-values {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 0;
-  border: 1px solid rgba(255,255,255,0.06);
-  background: var(--forged-steel);
-}
-
-.about-value {
-  padding: var(--space-xl);
-  text-align: center;
-  border-right: 1px solid rgba(255,255,255,0.04);
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-sm);
-  transition: background var(--duration-base);
-}
-
-.about-value:last-child {
-  border-right: none;
-}
-
-.about-value:hover {
-  background: rgba(200,150,106,0.04);
-}
-
-.about-value-icon {
-  font-size: 1.5rem;
-  margin-bottom: var(--space-xs);
-}
-
-.about-value-title {
-  font-family: 'Rajdhani', sans-serif;
-  font-size: var(--text-lg);
-  font-weight: 600;
-  color: var(--pure-white);
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-}
-
-.about-value-desc {
-  font-size: var(--text-xs);
-  color: var(--machine-gray);
-  line-height: 1.6;
-}
-
-@media (max-width: 768px) {
-  .about-grid {
-    grid-template-columns: 1fr;
-    gap: var(--space-2xl);
-  }
-  .about-values {
-    grid-template-columns: 1fr;
-  }
-  .about-value {
-    border-right: none;
-    border-bottom: 1px solid rgba(255,255,255,0.04);
-  }
-}
-
-/* ══════════════════════════════════════════
-   PHILOSOPHY STRIP
-   ══════════════════════════════════════════ */
-
-.philosophy {
-  background: var(--forged-steel);
-  padding: var(--space-3xl) var(--space-2xl);
-  text-align: center;
-  border-top: 1px solid rgba(255,255,255,0.04);
-  border-bottom: 1px solid rgba(255,255,255,0.04);
-}
-
-.philosophy-quote {
-  max-width: 48ch;
-  margin: 0 auto;
-  font-family: 'Rajdhani', sans-serif;
-  font-size: var(--text-2xl);
-  font-weight: 500;
-  color: var(--pure-white);
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  line-height: 1.4;
-}
-
-.philosophy-quote em {
-  font-style: normal;
-  color: var(--burnished-brass);
-}
-
-/* ══════════════════════════════════════════
-   FOOTER
-   ══════════════════════════════════════════ */
-
-.footer {
-  background: var(--obsidian);
-  padding: var(--space-3xl) var(--space-2xl) var(--space-xl);
-  border-top: 1px solid rgba(255,255,255,0.04);
-}
-
-.footer-grid {
-  max-width: var(--max-width);
-  margin: 0 auto;
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: var(--space-2xl);
-  flex-wrap: wrap;
-  margin-bottom: var(--space-2xl);
-}
-
-.footer-brand {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-xs);
-}
-
-.footer-brand-name {
-  font-family: 'Rajdhani', sans-serif;
-  font-size: var(--text-xl);
-  font-weight: 700;
-  color: var(--pure-white);
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-}
-
-.footer-brand-name span {
-  color: var(--burnished-brass);
-}
-
-.footer-brand-sub {
-  font-size: var(--text-xs);
-  color: var(--machine-gray);
-}
-
-.footer-links {
-  display: flex;
-  gap: var(--space-2xl);
-  flex-wrap: wrap;
-}
-
-.footer-link-group {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-sm);
-}
-
-.footer-link-title {
-  font-size: var(--text-xs);
-  color: var(--machine-gray);
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  margin-bottom: var(--space-xs);
-}
-
-.footer-link-group a {
-  font-size: var(--text-sm);
-  color: rgba(139,150,158,0.7);
-  transition: color var(--duration-fast);
-}
-
-.footer-link-group a:hover {
-  color: var(--burnished-brass);
-}
-
-.footer-bottom {
-  max-width: var(--max-width);
-  margin: 0 auto;
-  padding-top: var(--space-lg);
-  border-top: 1px solid rgba(255,255,255,0.04);
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: var(--space-md);
-}
-
-.footer-copy {
-  font-size: var(--text-xs);
-  color: rgba(139,150,158,0.5);
-}
-
-@media (max-width: 768px) {
-  .footer-grid { flex-direction: column; }
-  .footer-bottom { flex-direction: column; align-items: flex-start; }
-}
-
-/* ══════════════════════════════════════════
-   SCROLL REVEAL ANIMATIONS
-   ══════════════════════════════════════════ */
-
-.reveal {
-  opacity: 0;
-  transform: translateY(24px);
-  transition:
-    opacity var(--duration-slow) var(--ease-out-expo),
-    transform var(--duration-slow) var(--ease-out-expo);
-}
-
-.reveal.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-/* Stagger for cards */
-.product-card:nth-child(1) { transition-delay: 0ms; }
-.product-card:nth-child(2) { transition-delay: 0ms; }
-.product-card:nth-child(3) { transition-delay: 0ms; }
-.product-card:nth-child(4) { transition-delay: 0ms; }
-
-/* ══════════════════════════════════════════
-   REDUCED MOTION
-   ══════════════════════════════════════════ */
-
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-  }
-  .reveal { opacity: 1; transform: none; }
-}
-</style>
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
 
-<!-- ═══════════════ NAVIGATION ═══════════════ -->
-<nav class="nav" role="navigation" aria-label="主导航">
-  <a href="#" class="nav-brand" aria-label="MENSURE 首页">
-    <span class="nav-logo">MEN<span>SURE</span></span>
-  </a>
-  <button class="nav-toggle" aria-label="菜单" aria-expanded="false" onclick="document.querySelector('.nav-links').classList.toggle('open'); this.setAttribute('aria-expanded', document.querySelector('.nav-links').classList.contains('open'));">
-    <span></span><span></span><span></span>
+  <header class="site-header" id="site-header">
+    <div class="container site-header__inner">
+      <a class="brand-lockup" href="#home" aria-label="八橙科技首页">
+        <svg class="brand-lockup__mark" viewBox="0 0 64 42" aria-hidden="true">
+          <defs>
+            <linearGradient id="brand-gradient" x1="4" y1="36" x2="58" y2="4" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#ffb24d"/>
+              <stop offset="1" stop-color="#ff6819"/>
+            </linearGradient>
+          </defs>
+          <path d="M7 28C2 20 7 8 17 7c8-1 13 4 17 10 3 5 7 9 12 8 6-1 10-8 6-14-4-6-14-3-20 4L11 37" fill="none" stroke="url(#brand-gradient)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="50" cy="7" r="3" fill="#ff7a24"/>
+        </svg>
+        <span class="brand-lockup__word">
+          <strong>八橙科技</strong>
+          <small>ORANGES TECH</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="主导航">
+        <a href="#about" data-nav-link>关于八橙</a>
+        <a href="#brand" data-nav-link>旗下品牌</a>
+        <a href="#products" data-nav-link>代表产品</a>
+        <a href="#reach" data-nav-link>全球足迹</a>
+        <a href="#honors" data-nav-link>荣誉认可</a>
+      </nav>
+
+      <div class="site-header__actions">
+        <button class="icon-button theme-toggle" type="button" aria-label="切换到深色模式" aria-pressed="false">
+          <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="3.5"/>
+            <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4"/>
+          </svg>
+          <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M19.4 15.1A8.3 8.3 0 0 1 8.9 4.6 8.5 8.5 0 1 0 19.4 15.1Z"/>
+          </svg>
+        </button>
+        <a class="header-cta" href="#products"><span>看产品</span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 9h9M9.5 5l4 4-4 4"/></svg></a>
+        <button class="menu-toggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true" inert>
+    <div class="mobile-menu__inner">
+      <p class="mobile-menu__eyebrow">八橙科技 · 自广州，向全球</p>
+      <nav class="mobile-menu__nav" aria-label="移动端导航">
+        <a href="#about"><span>01</span>关于八橙</a>
+        <a href="#brand"><span>02</span>旗下品牌</a>
+        <a href="#products"><span>03</span>代表产品</a>
+        <a href="#reach"><span>04</span>全球足迹</a>
+        <a href="#honors"><span>05</span>荣誉认可</a>
+      </nav>
+      <div class="mobile-menu__footer">
+        <p>百变刀剪，美好多一点。</p>
+        <a href="https://www.suprent.com/" target="_blank" rel="noopener noreferrer">访问 SUPRENT 全球站</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero__wash" aria-hidden="true"></div>
+      <div class="container hero__layout">
+        <div class="hero__copy">
+          <p class="eyebrow hero-anim" style="--delay: 80ms"><span class="eyebrow__dot"></span>八橙科技 · 自广州，向全球</p>
+          <h1 class="hero__title" id="hero-title" aria-label="帮世界剪掉一点无趣">
+            <span class="hero__line"><span class="hero__line-inner" style="--delay: 160ms">帮世界</span></span>
+            <span class="hero__line"><span class="hero__line-inner" style="--delay: 230ms">剪掉一点</span></span>
+            <span class="hero__line hero__line--cut"><span class="hero__line-inner" style="--delay: 300ms">无趣</span><i class="hero__slicer" aria-hidden="true"></i></span>
+          </h1>
+          <p class="hero__lead hero-anim" style="--delay: 520ms">以用户洞察定义产品，以刀头、马达与整机体验的持续创新，把更利落、更好用的电动刀剪带到全球。</p>
+          <div class="hero__actions hero-anim" style="--delay: 610ms">
+            <a class="button button--dark" href="#about">
+              <span>认识八橙</span>
+              <span class="button__icon" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M4.5 10h10M10.5 5.8l4.2 4.2-4.2 4.2"/></svg></span>
+            </a>
+            <a class="link-arrow" href="#products">
+              <span>探索代表产品</span>
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 10h10M10.5 5.8l4.2 4.2-4.2 4.2"/></svg>
+            </a>
+          </div>
+          <ul class="hero__proof hero-anim" style="--delay: 700ms" aria-label="企业资质">
+            <li>国家高新技术企业</li>
+            <li>第二届广州百家新锐企业</li>
+          </ul>
+        </div>
+
+        <div class="hero__visual hero-anim" style="--delay: 260ms">
+          <div class="hero__orbit" aria-hidden="true"><span></span></div>
+          <figure class="hero__product" data-parallax>
+            <div class="hero__product-parallax" data-parallax-layer>
+              <img src="assets/product-2.jpg" width="1600" height="1600" alt="SUPRENT 7500 RPM 无线理发器、细节修剪器和完整配件套装" fetchpriority="high" decoding="async">
+            </div>
+          </figure>
+          <div class="spec-chip spec-chip--top" data-parallax-layer aria-hidden="true">
+            <strong>7500</strong><span>RPM<br>高速电机</span>
+          </div>
+          <div class="spec-chip spec-chip--bottom" data-parallax-layer aria-hidden="true">
+            <strong>5<small>h</small></strong><span>无线<br>续航</span>
+          </div>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#about" aria-label="向下探索关于八橙">
+        <span>向下探索</span><i aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-intro">
+          <p class="kicker">关于八橙 <span>ABOUT ORANGES</span></p>
+          <div class="section-intro__grid">
+            <h2 id="about-title">一把好刀剪，<br><span>先要懂人。</span></h2>
+            <div class="section-intro__copy">
+              <p>八橙科技成立于 2016 年，总部位于广州。我们是一家面向全球的专业电动刀剪品牌商，围绕刀头、马达、电路板与整机体验持续研发，把用户洞察、技术创新与设计表达，做成每一件看得见、摸得着的产品。</p>
+              <p>从一支产品到一个品牌，再到一套全球零售能力，我们始终相信：高性能是起点，真实体验才是答案。</p>
+            </div>
+          </div>
+        </header>
+
+        <div class="about__canvas">
+          <article class="purpose-card purpose-card--mission">
+            <span class="purpose-card__number" aria-hidden="true">8</span>
+            <p class="purpose-card__label">使命 <span>MISSION</span></p>
+            <h3>用更锋利的产品表达，<br>帮世界剪掉一点无趣。</h3>
+            <p>不止把东西剪短，也把繁琐剪掉，把从容、风格和一点好玩留给每一天。</p>
+          </article>
+          <article class="purpose-card purpose-card--vision">
+            <p class="purpose-card__label">愿景 <span>VISION</span></p>
+            <h3>成为世界领先的<br>电动刀剪品牌商。</h3>
+            <div class="purpose-card__orb" aria-hidden="true">
+              <span>ORANGES</span>
+              <small>SINCE 2016</small>
+            </div>
+          </article>
+          <aside class="about__principle" aria-label="产品原则">
+            <p class="about__principle-title">我们怎样做产品</p>
+            <ol>
+              <li><span>01</span><div><strong>从真实场景开始</strong><p>先理解不同发质、胡须与使用习惯，再定义功能。</p></div></li>
+              <li><span>02</span><div><strong>把核心能力握在手里</strong><p>在刀头、马达与电路板等关键部件上持续迭代。</p></div></li>
+              <li><span>03</span><div><strong>让专业变得好用</strong><p>把复杂技术藏进顺手、耐看、愿意每天拿起的体验里。</p></div></li>
+            </ol>
+          </aside>
+        </div>
+
+        <ul class="values-row" aria-label="八橙价值观">
+          <li>创新高效</li>
+          <li>利他内求</li>
+          <li>多元兼容</li>
+          <li>跬步千里</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="brand section" id="brand" aria-labelledby="brand-title">
+      <div class="brand__watermark" aria-hidden="true">SUPRENT</div>
+      <div class="container brand__layout">
+        <div class="brand__copy">
+          <p class="kicker kicker--light">旗下代表品牌 <span>SUPRENT · 速浦刃</span></p>
+          <h2 id="brand-title"><span>专业有锋芒，</span><br>风格不无趣。</h2>
+          <p class="brand__tagline">Superior, Enticing. <span>极致性能，魅力表达。</span></p>
+          <p class="brand__lead">专业理发工具不该只是工具。它要有力量，有手感，也有自己的风格——不止被使用，也值得被看见、被记住、被表达。</p>
+          <p class="brand__lead">SUPRENT 面向全球 Barber、专业从业者与高标准用户，打造兼具性能、精度、设计与表达的电动理发工具。</p>
+
+          <ul class="brand__details" aria-label="SUPRENT 产品特点">
+            <li><span>01</span><strong>专业级动力</strong><small>为厚发与高频使用而生</small></li>
+            <li><span>02</span><strong>精准刀头</strong><small>从大面修剪到轮廓雕刻</small></li>
+            <li><span>03</span><strong>直觉操控</strong><small>磁吸配件与清晰状态反馈</small></li>
+            <li><span>04</span><strong>无线自由</strong><small>长续航与通用 USB-C 补能</small></li>
+          </ul>
+
+          <a class="button button--orange" href="https://www.suprent.com/" target="_blank" rel="noopener noreferrer">
+            <span>访问 SUPRENT 全球站</span>
+            <span class="button__icon" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M4.5 10h10M10.5 5.8l4.2 4.2-4.2 4.2"/></svg></span>
+          </a>
+        </div>
+
+        <div class="brand__visual">
+          <div class="brand__disc" aria-hidden="true"></div>
+          <figure class="brand__product">
+            <img src="assets/product-1.jpg" width="1600" height="1600" alt="SUPRENT 专业理发器与零间隙 T 型修剪器套装，紫黑色涂装并配有磁吸限位梳" loading="lazy" decoding="async">
+            <figcaption>SUPRENT PROFESSIONAL BARBER COMBO</figcaption>
+          </figure>
+          <div class="brand__stamp" aria-hidden="true"><span>SUPERIOR</span><i></i><span>ENTICING</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="products section" id="products" aria-labelledby="products-title">
+      <div class="container">
+        <header class="section-intro section-intro--products">
+          <p class="kicker">代表产品 <span>SELECTED PRODUCTS</span></p>
+          <div class="section-intro__grid">
+            <h2 id="products-title">把专业，<br><span>放进每一次修剪。</span></h2>
+            <p class="section-intro__standfirst">两款 SUPRENT 代表作，从动力、刀头到续航，把专业理发店里的利落手感，带进更日常的使用场景。</p>
+          </div>
+        </header>
+
+        <article class="product product--one" aria-labelledby="product-one-title">
+          <div class="product__copy">
+            <p class="product__label"><span>01</span> 专业理发器 &amp; 零间隙 T 型修剪器套装</p>
+            <h3 id="product-one-title">把理发店的利落，<br>带回家。</h3>
+            <p class="product__lead">经专业理发师测试的 SUPRENT 理发器套装，以高转速动力、蓝色钛涂层刀头与可调刀距，完成从整体修剪、渐变过渡到细线雕刻的完整动作。</p>
+            <p class="product__note">5V Boost 让电机在负载下保持稳定输出；蓝色钛涂层与高强度陶瓷刀头降低摩擦与温升，长时间使用依然顺手。</p>
+            <dl class="product__specs">
+              <div><dt>10,000 <small>RPM</small></dt><dd>峰值电机转速</dd></div>
+              <div><dt>0.5–3.5 <small>mm</small></dt><dd>五档可调刀距</dd></div>
+              <div><dt>6 <small>枚</small></dt><dd>磁吸式限位梳</dd></div>
+              <div><dt>5–6 <small>次</small></dt><dd>单次充电可完成理发</dd></div>
+            </dl>
+            <a class="button button--paper" href="https://www.amazon.de/gp/product/B0GWPTQS1V?th=1" target="_blank" rel="noopener noreferrer">
+              <span>在 Amazon.de 查看</span>
+              <span class="button__icon" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M4.5 10h10M10.5 5.8l4.2 4.2-4.2 4.2"/></svg></span>
+            </a>
+          </div>
+          <figure class="product__visual" data-zoom>
+            <span class="product__index" aria-hidden="true">01</span>
+            <div class="product__image-wrap">
+              <img src="assets/product-1.jpg" width="1600" height="1600" alt="SUPRENT 专业理发器套装，包含理发器、T 型修剪器、六枚磁吸限位梳、充电底座、润滑油和 USB-C 充电线" loading="lazy" decoding="async">
+            </div>
+            <figcaption><span>HC586VX-3D2</span><span>专业理发套装</span></figcaption>
+          </figure>
+        </article>
+
+        <article class="product product--two" aria-labelledby="product-two-title">
+          <figure class="product__visual" data-zoom>
+            <span class="product__index" aria-hidden="true">02</span>
+            <div class="product__image-wrap">
+              <img src="assets/product-2.jpg" width="1600" height="1600" alt="SUPRENT 7500 RPM 无线理发器套装，黑色机身配 LED 显示屏、限位梳、充电线、清洁刷与理发围布" loading="lazy" decoding="async">
+            </div>
+            <figcaption><span>HC236TX2025</span><span>7500 RPM 无线套装</span></figcaption>
+          </figure>
+          <div class="product__copy">
+            <p class="product__label"><span>02</span> 7500 RPM 无线理发器套装</p>
+            <h3 id="product-two-title">一推一剪，<br>利落成形。</h3>
+            <p class="product__lead">7500 RPM 系列高速电机，配合零间隙 T 型细节刀头与 LED 智能显示，让短发、胡须与鬓角修整一套完成。</p>
+            <p class="product__note">2500 mAh 锂电池充电约 180 分钟，可无线使用约 5 小时；USB-C 可随时连接笔记本、充电器或移动电源补能。</p>
+            <dl class="product__specs">
+              <div><dt>7500 <small>RPM</small></dt><dd>高速系列电机</dd></div>
+              <div><dt>≈5 <small>h</small></dt><dd>无线使用时长</dd></div>
+              <div><dt>180 <small>min</small></dt><dd>完整充电时间</dd></div>
+              <div><dt>9 <small>枚</small></dt><dd>主体 6 枚 + 细节 3 枚</dd></div>
+            </dl>
+            <a class="button button--paper" href="https://www.amazon.de/gp/product/B0DFQ13BM1" target="_blank" rel="noopener noreferrer">
+              <span>在 Amazon.de 查看</span>
+              <span class="button__icon" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M4.5 10h10M10.5 5.8l4.2 4.2-4.2 4.2"/></svg></span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="reach section" id="reach" aria-labelledby="reach-title">
+      <div class="container reach__layout">
+        <div class="reach__copy">
+          <p class="kicker">全球足迹 <span>GLOBAL REACH</span></p>
+          <h2 id="reach-title">从广州出发，<br><span>让好用被更多人看见。</span></h2>
+          <p class="reach__lead">今天，八橙的产品已走进 20 多个国家和地区，陪伴 800 多万全球消费者。我们把来自真实用户的反馈带回研发，再让下一代产品走得更远。</p>
+          <div class="reach__stats" aria-label="全球足迹数据">
+            <div class="reach-stat">
+              <strong data-count="20" data-suffix="+" aria-label="20 多个">20+</strong>
+              <span>国家和地区</span>
+            </div>
+            <div class="reach-stat">
+              <strong data-count="800" data-suffix="万+" aria-label="800 多万">800万+</strong>
+              <span>全球消费者</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="reach__map" data-draw-map>
+          <svg viewBox="0 0 720 560" role="img" aria-labelledby="map-title map-desc">
+            <title id="map-title">八橙科技全球足迹示意</title>
+            <desc id="map-desc">从广州出发，连接欧洲、北美、日本与澳洲等全球市场。</desc>
+            <defs>
+              <radialGradient id="globe-fill" cx="36%" cy="28%" r="75%">
+                <stop offset="0" stop-color="#fff8ef"/>
+                <stop offset="1" stop-color="#ffc992"/>
+              </radialGradient>
+              <filter id="soft-shadow" x="-30%" y="-30%" width="160%" height="160%">
+                <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#9f3c0f" flood-opacity=".14"/>
+              </filter>
+            </defs>
+            <ellipse cx="360" cy="520" rx="245" ry="20" fill="#b44a17" opacity=".09"/>
+            <g class="globe" filter="url(#soft-shadow)">
+              <circle cx="442" cy="285" r="174" fill="url(#globe-fill)"/>
+              <ellipse cx="442" cy="285" rx="88" ry="174" fill="none"/>
+              <ellipse cx="442" cy="285" rx="142" ry="174" fill="none"/>
+              <ellipse cx="442" cy="285" rx="174" ry="58" fill="none"/>
+              <ellipse cx="442" cy="285" rx="174" ry="112" fill="none"/>
+              <path d="M268 285h348M442 111v348"/>
+            </g>
+            <g class="routes">
+              <path class="route route--1" pathLength="1" d="M500 335C431 254 333 142 245 166"/>
+              <path class="route route--2" pathLength="1" d="M500 335C379 192 223 105 91 222"/>
+              <path class="route route--3" pathLength="1" d="M500 335C546 290 590 231 638 238"/>
+              <path class="route route--4" pathLength="1" d="M500 335C533 382 560 449 592 480"/>
+            </g>
+            <g class="map-pins">
+              <g class="map-pin map-pin--europe"><circle cx="245" cy="166" r="7"/><text x="240" y="140">欧洲</text></g>
+              <g class="map-pin map-pin--na"><circle cx="91" cy="222" r="7"/><text x="84" y="195">北美</text></g>
+              <g class="map-pin map-pin--jp"><circle cx="638" cy="238" r="7"/><text x="628" y="212">日本</text></g>
+              <g class="map-pin map-pin--au"><circle cx="592" cy="480" r="7"/><text x="582" y="520">澳洲</text></g>
+            </g>
+            <g class="origin">
+              <circle class="origin__halo" cx="500" cy="335" r="24"/>
+              <circle class="origin__dot" cx="500" cy="335" r="11"/>
+              <circle class="origin__core" cx="500" cy="335" r="4"/>
+              <text x="519" y="328">广州</text>
+              <text class="origin__en" x="519" y="347">GUANGZHOU · HQ</text>
+            </g>
+          </svg>
+          <figcaption>
+            <span><i></i>广州总部</span>
+            <span>全球市场连接示意，非地理比例地图</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="honors section" id="honors" aria-labelledby="honors-title">
+      <div class="container honors__layout">
+        <header class="honors__intro">
+          <p class="kicker">荣誉与认可 <span>HONORS</span></p>
+          <h2 id="honors-title">把认真，做成<br><span>被看见的标准。</span></h2>
+          <p>从技术创新、品牌出海到行业协作，每一份认可都来自长期投入，也提醒我们把下一件产品做得更好。</p>
+        </header>
+        <ol class="honor-list">
+          <li><span class="honor-list__tag">资质</span><div><strong>国家高新技术企业</strong><p>通过国家高新技术企业认定与复审。</p></div></li>
+          <li><span class="honor-list__tag">城市</span><div><strong>第二届广州百家新锐企业</strong><p>入选广州百家新锐企业名单。</p></div></li>
+          <li><span class="honor-list__tag">品牌</span><div><strong>“消费者喜爱的出海品牌”</strong><p>SUPRENT 速浦刃连续两年获得该称号。</p></div></li>
+          <li><span class="honor-list__tag">2023</span><div><strong>广州市跨境电商品牌出海优秀案例</strong><p>以自主品牌与产品能力入选优秀案例。</p></div></li>
+          <li><span class="honor-list__tag">2024</span><div><strong>CT Barber Expo 参展品牌</strong><p>SUPRENT 登上国际 Barber 行业展会舞台。</p></div></li>
+          <li><span class="honor-list__tag">行业</span><div><strong>广东省网商协会“中坚力量奖”</strong><p>在品牌出海与行业协作中获得认可。</p></div></li>
+          <li><span class="honor-list__tag">2022</span><div><strong>广州科技创新创业大赛优秀奖</strong><p>新一代信息技术行业成长组。</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="closing" aria-labelledby="closing-title">
+      <div class="closing__stripe" aria-hidden="true"></div>
+      <div class="container closing__inner">
+        <p class="kicker">八橙科技 <span>ORANGES TECH</span></p>
+        <h2 id="closing-title">下一剪，<br><span>继续有趣。</span></h2>
+        <p>百变刀剪，美好多一点。</p>
+        <div class="closing__actions">
+          <a class="button button--dark" href="#products"><span>查看代表产品</span><span class="button__icon" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M4.5 10h10M10.5 5.8l4.2 4.2-4.2 4.2"/></svg></span></a>
+          <a class="button button--outline" href="https://www.suprent.com/" target="_blank" rel="noopener noreferrer"><span>访问 SUPRENT 全球站</span><span class="button__icon" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M4.5 10h10M10.5 5.8l4.2 4.2-4.2 4.2"/></svg></span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <a class="brand-lockup brand-lockup--footer" href="#home" aria-label="返回八橙科技首页">
+            <svg class="brand-lockup__mark" viewBox="0 0 64 42" aria-hidden="true">
+              <path d="M7 28C2 20 7 8 17 7c8-1 13 4 17 10 3 5 7 9 12 8 6-1 10-8 6-14-4-6-14-3-20 4L11 37" fill="none" stroke="#ff7a24" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="50" cy="7" r="3" fill="#ffb24d"/>
+            </svg>
+            <span class="brand-lockup__word"><strong>八橙科技</strong><small>ORANGES TECH</small></span>
+          </a>
+          <p>用更锋利的产品表达，<br>帮世界剪掉一点无趣。</p>
+        </div>
+        <div class="site-footer__links">
+          <div>
+            <p>了解八橙</p>
+            <a href="#about">关于八橙</a>
+            <a href="#reach">全球足迹</a>
+            <a href="#honors">荣誉认可</a>
+          </div>
+          <div>
+            <p>品牌与产品</p>
+            <a href="#brand">SUPRENT 速浦刃</a>
+            <a href="https://www.amazon.de/gp/product/B0GWPTQS1V?th=1" target="_blank" rel="noopener noreferrer">专业理发套装</a>
+            <a href="https://www.amazon.de/gp/product/B0DFQ13BM1" target="_blank" rel="noopener noreferrer">7500 RPM 无线套装</a>
+          </div>
+          <div>
+            <p>外部链接</p>
+            <a href="https://www.suprent.com/" target="_blank" rel="noopener noreferrer">SUPRENT 全球站</a>
+            <a href="https://www.8-oranges.com/" target="_blank" rel="noopener noreferrer">八橙科技原官网</a>
+          </div>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>© 2016–2026 八橙科技（广州）有限公司</p>
+        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">粤ICP备19117594号-1</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="返回页面顶部" tabindex="-1" inert>
+    <span class="back-to-top__ring" aria-hidden="true"></span>
+    <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 15V4.5M5.8 8.7 10 4.5l4.2 4.2"/></svg>
   </button>
-  <div class="nav-links">
-    <a href="#products">产品</a>
-    <a href="#about">关于我们</a>
-    <a href="#contact">联系</a>
-  </div>
-</nav>
-
-<!-- ═══════════════ HERO ═══════════════ -->
-<section class="hero" aria-labelledby="hero-heading">
-  <div class="hero-content">
-    <div class="hero-text reveal">
-      <div class="hero-kicker">
-        <span class="section-label">广州三曜电商有限公司</span>
-      </div>
-      <h1 id="hero-heading" class="hero-title">
-        精密理容<br><em>型格</em>自定
-      </h1>
-      <p class="hero-desc">
-        MENSURE 将精密工程融入男士理容工具，<br>
-        让每一次修剪，都成为对自我的精雕细琢。
-      </p>
-      <div class="hero-stats">
-        <div>
-          <div class="hero-stat-value">4</div>
-          <div class="hero-stat-label">旗舰系列</div>
-        </div>
-        <div>
-          <div class="hero-stat-value">7,500</div>
-          <div class="hero-stat-label">最高 RPM</div>
-        </div>
-        <div>
-          <div class="hero-stat-value">120<span style="font-size:0.5em;font-weight:400;">min</span></div>
-          <div class="hero-stat-label">超长续航</div>
-        </div>
-      </div>
-    </div>
-    <div class="hero-visual reveal">
-      <div class="hero-orb" aria-hidden="true">
-        <div class="hero-orb-text">
-          MENSURE
-          <small>Since 2023</small>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════ PRODUCTS ═══════════════ -->
-<section id="products" class="section products-section" aria-labelledby="products-heading">
-  <div class="section-header reveal">
-    <div>
-      <span class="section-label">Products</span>
-      <h2 id="products-heading" class="section-title">旗舰产品系列</h2>
-    </div>
-    <p class="section-subtitle">
-      每一款产品都经过精密调校，从刀片到马达，<br>从材质到交互，只为无可挑剔的理容体验。
-    </p>
-  </div>
-
-  <div class="products-grid">
-
-    <!-- Product 1: Foil Shaver & Beard Trimmer Combo -->
-    <article class="product-card reveal" tabindex="0" aria-labelledby="prod1-name">
-      <span class="product-number">01</span>
-      <h3 id="prod1-name" class="product-name">
-        箔式剃须刀 &amp; 胡须修剪器组合
-      </h3>
-      <div class="product-features">
-        <p class="product-feature">超薄箔网刀头，双浮动刀头贴合面部轮廓，顺滑零刺激</p>
-        <p class="product-feature">3 档转速可调（6500 / 7000 / 7500 RPM），LED 实时显示</p>
-        <p class="product-feature">IPX5 防水，干湿双剃，刀头可拆卸水洗</p>
-        <p class="product-feature">90 分钟续航，Type-C 充电，配备充电展示底座</p>
-      </div>
-      <div class="product-meta">
-        <div class="product-meta-item">
-          <span class="product-meta-value">7500 RPM</span>
-          <span class="product-meta-label">最高转速</span>
-        </div>
-        <div class="product-meta-item">
-          <span class="product-meta-value">90 min</span>
-          <span class="product-meta-label">续航</span>
-        </div>
-        <div class="product-meta-item">
-          <span class="product-meta-value">IPX5</span>
-          <span class="product-meta-label">防水</span>
-        </div>
-      </div>
-    </article>
-
-    <!-- Product 2: Rotary Shaver & Beard Trimmer Combo -->
-    <article class="product-card reveal" tabindex="0" aria-labelledby="prod2-name">
-      <span class="product-number">02</span>
-      <h3 id="prod2-name" class="product-name">
-        旋转式剃须刀 &amp; 胡须修剪器组合
-      </h3>
-      <div class="product-features">
-        <p class="product-feature">4D 柔性浮动刀头，无缝贴合面部角度，无死角剃净</p>
-        <p class="product-feature">磁吸可拆卸刀头，一秒拆装，双环刀网高效覆盖</p>
-        <p class="product-feature">LCD 清晰显示电量与使用状态，防滑握柄设计</p>
-        <p class="product-feature">120 分钟超长续航，Type-C 快充，旅行锁 + 充电底座</p>
-      </div>
-      <div class="product-meta">
-        <div class="product-meta-item">
-          <span class="product-meta-value">4D</span>
-          <span class="product-meta-label">浮动刀头</span>
-        </div>
-        <div class="product-meta-item">
-          <span class="product-meta-value">120 min</span>
-          <span class="product-meta-label">续航</span>
-        </div>
-        <div class="product-meta-item">
-          <span class="product-meta-value">IPX5</span>
-          <span class="product-meta-label">防水</span>
-        </div>
-      </div>
-    </article>
-
-    <!-- Product 3: Professional Hair Clippers -->
-    <article class="product-card reveal" tabindex="0" aria-labelledby="prod3-name">
-      <span class="product-number">03</span>
-      <h3 id="prod3-name" class="product-name">
-        专业理发器 · 涂鸦限定版
-      </h3>
-      <div class="product-features">
-        <p class="product-feature">大胆涂鸦设计，锌合金机身 + 橡胶防滑握柄，风格与耐用兼备</p>
-        <p class="product-feature">7500RPM 高速马达，金属+橡胶双重减震，平稳低噪</p>
-        <p class="product-feature">零间隙刀头，5 档微调 + 10 色标限位梳，从日常修剪到渐变雕刻</p>
-        <p class="product-feature">5 小时续航，Type-C 快充，附赠收纳包及全套配件</p>
-      </div>
-      <div class="product-meta">
-        <div class="product-meta-item">
-          <span class="product-meta-value">7500 RPM</span>
-          <span class="product-meta-label">马达转速</span>
-        </div>
-        <div class="product-meta-item">
-          <span class="product-meta-value">5 hrs</span>
-          <span class="product-meta-label">续航</span>
-        </div>
-        <div class="product-meta-item">
-          <span class="product-meta-value">10</span>
-          <span class="product-meta-label">限位梳</span>
-        </div>
-      </div>
-    </article>
-
-    <!-- Product 4: Electric Shaver -->
-    <article class="product-card reveal" tabindex="0" aria-labelledby="prod4-name">
-      <span class="product-number">04</span>
-      <h3 id="prod4-name" class="product-name">
-        电动剃须刀 · 弹出式鬓角刀
-      </h3>
-      <div class="product-features">
-        <p class="product-feature">多角度浮动三刀头，0.01mm 纳米刀片，9000RPM 静音马达</p>
-        <p class="product-feature">IPX7 级防水，可 30 分钟浸泡，磁吸弹开刀头即冲即净</p>
-        <p class="product-feature">LED 仪表盘：电量显示 + 清洁提醒 + 旅行锁 + 低电警报</p>
-        <p class="product-feature">90 天电池续航（每次 60 分钟），720mm 跌落测试认证</p>
-      </div>
-      <div class="product-meta">
-        <div class="product-meta-item">
-          <span class="product-meta-value">9000 RPM</span>
-          <span class="product-meta-label">马达转速</span>
-        </div>
-        <div class="product-meta-item">
-          <span class="product-meta-value">90 天</span>
-          <span class="product-meta-label">电池续航</span>
-        </div>
-        <div class="product-meta-item">
-          <span class="product-meta-value">IPX7</span>
-          <span class="product-meta-label">防水等级</span>
-        </div>
-      </div>
-    </article>
-
-  </div>
-</section>
-
-<!-- ═══════════════ PHILOSOPHY ═══════════════ -->
-<div class="philosophy" aria-label="品牌理念">
-  <p class="philosophy-quote reveal">
-    理容不是任务，<br>是每天的<em>仪式</em>与<em>表达</em>。
-  </p>
-</div>
-
-<!-- ═══════════════ ABOUT ═══════════════ -->
-<section id="about" class="section about-section" aria-labelledby="about-heading">
-  <div class="about-grid">
-    <div class="reveal">
-      <span class="section-label about-label">About</span>
-      <h2 id="about-heading" class="about-title">关于三曜</h2>
-      <div class="about-text">
-        <p>
-          广州三曜电商有限公司创立于 2023 年，旗下品牌 <strong>MENSURE</strong> 致力于为现代男性
-          提供<strong>精密、可靠、有风格</strong>的个人理容工具。
-        </p>
-        <p>
-          我们认为，一把好的理容工具，应当像精密仪器一样准确，像艺术品一样耐看。
-          MENSURE 的每一款产品，从马达转速到刀片间隙，从材质触感到视觉设计，
-          都经过反复雕琢——因为我们相信，<strong>对细节的执着，才是品牌真正的护城河</strong>。
-        </p>
-        <p>
-          从涂鸦限定版理发器到磁吸收纳的剃须组合，MENSURE 不只是工具，
-          它是你对自己生活方式的宣言。
-        </p>
-      </div>
-    </div>
-    <div class="reveal">
-      <div class="about-values">
-        <div class="about-value">
-          <span class="about-value-icon" aria-hidden="true">&#x2699;</span>
-          <span class="about-value-title">精密工程</span>
-          <span class="about-value-desc">每一颗马达、每一片刀网都经过严格校准与测试</span>
-        </div>
-        <div class="about-value">
-          <span class="about-value-icon" aria-hidden="true">&#x25C6;</span>
-          <span class="about-value-title">都市美学</span>
-          <span class="about-value-desc">涂鸦、金属、工业设计——风格与功能从不妥协</span>
-        </div>
-        <div class="about-value">
-          <span class="about-value-icon" aria-hidden="true">&#x2606;</span>
-          <span class="about-value-title">用户至上</span>
-          <span class="about-value-desc">Type-C 通用充电、旅行锁、防水设计，让体验无缝</span>
-        </div>
-        <div class="about-value">
-          <span class="about-value-icon" aria-hidden="true">&#x25C9;</span>
-          <span class="about-value-title">持久品质</span>
-          <span class="about-value-desc">锌合金机身、跌落测试、长续航电池——经得起时间考验</span>
-        </div>
-        <div class="about-value">
-          <span class="about-value-icon" aria-hidden="true">&#x2601;</span>
-          <span class="about-value-title">全球视野</span>
-          <span class="about-value-desc">立足中国，面向全球市场，打造国际级理容品牌</span>
-        </div>
-        <div class="about-value">
-          <span class="about-value-icon" aria-hidden="true">&#x2611;</span>
-          <span class="about-value-title">创新驱动</span>
-          <span class="about-value-desc">磁吸刀头、智能 LED、极速快充——不断突破行业边界</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════ FOOTER ═══════════════ -->
-<footer id="contact" class="footer" role="contentinfo">
-  <div class="footer-grid">
-    <div class="footer-brand">
-      <span class="footer-brand-name">MEN<span>SURE</span></span>
-      <span class="footer-brand-sub">广州三曜电商有限公司旗下品牌</span>
-    </div>
-    <div class="footer-links">
-      <div class="footer-link-group">
-        <span class="footer-link-title">产品</span>
-        <a href="#products">箔式剃须刀</a>
-        <a href="#products">旋转式剃须刀</a>
-        <a href="#products">专业理发器</a>
-        <a href="#products">电动剃须刀</a>
-      </div>
-      <div class="footer-link-group">
-        <span class="footer-link-title">关于</span>
-        <a href="#about">品牌故事</a>
-        <a href="#about">品牌理念</a>
-      </div>
-      <div class="footer-link-group">
-        <span class="footer-link-title">联系</span>
-        <a href="https://www.amazon.com/s?me=A3T0M5YWOZQG0L" target="_blank" rel="noopener">Amazon 旗舰店</a>
-        <span style="font-size:var(--text-sm);color:var(--machine-gray)">广州三曜电商有限公司</span>
-      </div>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <span class="footer-copy">&copy; 2023–2026 广州三曜电商有限公司. All rights reserved.</span>
-    <span class="footer-copy">MENSURE&reg; is a registered trademark.</span>
-  </div>
-</footer>
-
-<!-- ═══════════════ SCROLL REVEAL ═══════════════ -->
-<script>
-(function() {
-  'use strict';
-
-  /* --- Intersection Observer for scroll reveals --- */
-  const observerOptions = {
-    root: null,
-    rootMargin: '0px 0px -60px 0px',
-    threshold: 0.1
-  };
-
-  const observer = new IntersectionObserver(function(entries) {
-    entries.forEach(function(entry) {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-        observer.unobserve(entry.target);
-      }
-    });
-  }, observerOptions);
-
-  document.querySelectorAll('.reveal').forEach(function(el) {
-    observer.observe(el);
-  });
-
-  /* --- Nav scroll state --- */
-  let lastScroll = 0;
-  const nav = document.querySelector('.nav');
-
-  window.addEventListener('scroll', function() {
-    const now = window.scrollY;
-    if (now > 80) {
-      nav.style.background = 'rgba(12,14,16,0.88)';
-    } else {
-      nav.style.background = 'rgba(12,14,16,0.75)';
-    }
-    lastScroll = now;
-  }, { passive: true });
-
-  /* --- Close mobile nav on link click --- */
-  document.querySelectorAll('.nav-links a').forEach(function(link) {
-    link.addEventListener('click', function() {
-      var links = document.querySelector('.nav-links');
-      var toggle = document.querySelector('.nav-toggle');
-      if (links.classList.contains('open')) {
-        links.classList.remove('open');
-        toggle.setAttribute('aria-expanded', 'false');
-      }
-    });
-  });
-})();
-</script>
-
 </body>
 </html>
