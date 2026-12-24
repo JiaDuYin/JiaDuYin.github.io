@@ -1,11 +1,11 @@
 {
-  "name": "八橙科技 ORANGES TECH",
-  "short_name": "八橙科技",
-  "description": "帮世界剪掉一点无趣",
+  "name": "窈淑 YAOSHU",
+  "short_name": "YAOSHU",
+  "description": "广州市窈淑电子商务有限公司官网",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#fff7ee",
-  "theme_color": "#ff7a24",
+  "background_color": "#fff0df",
+  "theme_color": "#ffd7b8",
   "icons": [
     {
       "src": "assets/favicon.svg",
