@@ -19,7 +19,7 @@
     root.dataset.theme = theme;
     if (themeToggle) {
       themeToggle.setAttribute("aria-pressed", String(isDark));
-      themeToggle.setAttribute("aria-label", isDark ? "切换到浅色模式" : "切换到深色模式");
+      themeToggle.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
     }
     if (themeColor) themeColor.setAttribute("content", isDark ? "#0f1d21" : "#fff0df");
   }
@@ -79,7 +79,7 @@
     menuWasOpen = true;
     root.classList.add("menu-open");
     menuToggle.setAttribute("aria-expanded", "true");
-    menuToggle.setAttribute("aria-label", "关闭菜单");
+    menuToggle.setAttribute("aria-label", "Close menu");
     mobileMenu.setAttribute("aria-hidden", "false");
     mobileMenu.removeAttribute("inert");
     var firstLink = mobileMenu.querySelector("a[href]");
@@ -98,7 +98,7 @@
     menuWasOpen = false;
     root.classList.remove("menu-open");
     menuToggle.setAttribute("aria-expanded", "false");
-    menuToggle.setAttribute("aria-label", "打开菜单");
+    menuToggle.setAttribute("aria-label", "Open menu");
     mobileMenu.setAttribute("aria-hidden", "true");
     mobileMenu.setAttribute("inert", "");
     if (returnFocus && focusBeforeMenu && typeof focusBeforeMenu.focus === "function") {

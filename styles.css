@@ -1,7 +1,7 @@
 :root {
   color-scheme: light;
-  --font-display: "Bahnschrift", "DIN Alternate", "Arial Narrow", "PingFang SC", "Microsoft YaHei", sans-serif;
-  --font-body: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Bahnschrift", "DIN Alternate", "Avenir Next Condensed", "Helvetica Neue", "Segoe UI", Arial, sans-serif;
+  --font-body: "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
   --paper: #fff0df;
   --paper-2: #fff9f1;
   --apricot: #ffd7b8;
@@ -624,7 +624,7 @@ ul {
   padding: 18px 0;
   font-size: clamp(30px, 8vw, 46px);
   font-weight: 800;
-  letter-spacing: -0.04em;
+  letter-spacing: -0.02em;
   line-height: 1.1;
 }
 
@@ -742,7 +742,7 @@ html.menu-open .mobile-menu__inner {
   font-size: clamp(52px, 6.15vw, 86px);
   font-stretch: 88%;
   font-weight: 800;
-  letter-spacing: -0.065em;
+  letter-spacing: -0.045em;
   line-height: 1.04;
 }
 
@@ -750,7 +750,7 @@ html.menu-open .mobile-menu__inner {
   display: flex;
   width: fit-content;
   margin-top: 0.08em;
-  margin-left: -0.07em;
+  margin-left: -0.045em;
   align-items: flex-start;
   flex-direction: column;
   border-radius: 0.16em 0.16em 0.16em 0.04em;
@@ -935,6 +935,12 @@ html.menu-open .mobile-menu__inner {
   top: 20px;
   right: 8px;
   align-items: flex-end;
+  border: 1px solid var(--line);
+  border-radius: 14px 4px 14px 14px;
+  padding: 7px 10px 6px;
+  background: color-mix(in srgb, var(--paper-2) 92%, transparent);
+  color: var(--ink);
+  box-shadow: 0 8px 24px rgba(16, 39, 44, 0.12);
 }
 
 .route-origin span,
@@ -1034,7 +1040,7 @@ html.menu-open .mobile-menu__inner {
   font-size: clamp(40px, 4.8vw, 68px);
   font-stretch: 90%;
   font-weight: 800;
-  letter-spacing: -0.055em;
+  letter-spacing: -0.035em;
   line-height: 1.08;
   text-wrap: balance;
 }
@@ -1083,7 +1089,7 @@ html.menu-open .mobile-menu__inner {
   font-size: clamp(27px, 3vw, 42px);
   font-stretch: 90%;
   font-weight: 800;
-  letter-spacing: -0.045em;
+  letter-spacing: -0.025em;
   line-height: 1.1;
   text-wrap: balance;
 }
@@ -1272,7 +1278,7 @@ html.menu-open .mobile-menu__inner {
   font-size: clamp(36px, 4vw, 57px);
   font-stretch: 90%;
   font-weight: 800;
-  letter-spacing: -0.05em;
+  letter-spacing: -0.03em;
   line-height: 1.08;
 }
 
@@ -1322,7 +1328,7 @@ html.menu-open .mobile-menu__inner {
   font-size: clamp(30px, 3.2vw, 42px);
   font-stretch: 86%;
   font-weight: 700;
-  letter-spacing: -0.035em;
+  letter-spacing: -0.02em;
   line-height: 1;
 }
 
@@ -1422,15 +1428,15 @@ html.menu-open .mobile-menu__inner {
   justify-content: space-between;
   gap: 16px;
   margin-top: 24px;
-  padding-inline: 12px;
-  color: rgba(255, 241, 225, 0.68);
+  padding-inline: clamp(44px, 4.6vw, 58px);
+  color: rgba(16, 39, 44, 0.78);
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.08em;
 }
 
 .product-visual code {
-  color: var(--mint);
+  color: var(--night);
   font-family: var(--font-display);
   font-size: 11px;
   letter-spacing: 0.08em;
@@ -1590,7 +1596,7 @@ html.menu-open .mobile-menu__inner {
   font-size: clamp(26px, 2.7vw, 38px);
   font-stretch: 90%;
   font-weight: 800;
-  letter-spacing: -0.045em;
+  letter-spacing: -0.025em;
   line-height: 1.12;
   text-wrap: balance;
   transition: color var(--dur-base) ease;
@@ -1720,7 +1726,7 @@ html.menu-open .mobile-menu__inner {
   font-size: clamp(76px, 9vw, 128px);
   font-stretch: 82%;
   font-weight: 800;
-  letter-spacing: -0.075em;
+  letter-spacing: -0.04em;
   line-height: 0.82;
 }
 
@@ -2064,7 +2070,7 @@ html.menu-open .mobile-menu__inner {
   font-size: clamp(150px, 23vw, 420px);
   font-stretch: 80%;
   font-weight: 800;
-  letter-spacing: -0.07em;
+  letter-spacing: -0.035em;
   line-height: 0.8;
   opacity: 0.18;
   pointer-events: none;
@@ -2443,7 +2449,7 @@ html.menu-open .mobile-menu__inner {
 
   .hero__title {
     font-size: clamp(47px, 13vw, 76px);
-    letter-spacing: -0.07em;
+    letter-spacing: -0.04em;
   }
 
   .hero__lede {

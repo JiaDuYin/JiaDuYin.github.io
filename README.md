@@ -1,29 +1,29 @@
-# 窈淑 YAOSHU 官网
+# YAOSHU corporate website
 
-广州市窈淑电子商务有限公司的静态官网，无构建依赖。
+Static corporate website for Guangzhoushi Yaoshu Dianzi Shangwu Youxian Gongsi (YAOSHU). No build step is required.
 
-## 本地预览
+## Local preview
 
 ```powershell
 python -m http.server 4173
 ```
 
-打开 `http://localhost:4173/`。
+Open `http://localhost:4173/`.
 
-## 内容边界
+## Content scope
 
-- 公司主体：广州市窈淑电子商务有限公司
-- 公司信息：成立于 2017 年，位于广州天河，经营范围包括互联网商品零售与货物进出口
-- 在售产品：Amazon.de 当前由卖家 Yaoshu 销售的两款 SUPRENT 理容修剪套装
-- 评分快照：Amazon.de 卖家资料页，查看于 2026 年 12 月，实时数据以平台为准
+- Company: Guangzhoushi Yaoshu Dianzi Shangwu Youxian Gongsi
+- Facts: founded on 31 March 2017, based in Tianhe, Guangzhou; online retail and import and export of goods
+- Products: two SUPRENT grooming sets currently sold by the Yaoshu seller on Amazon.de
+- Rating snapshot: Amazon.de seller profile, viewed December 2026; live data belongs to the marketplace
 
-## 结构
+## Structure
 
-- `index.html`：语义化内容、SEO、Open Graph 与结构化数据
-- `styles.css`：浅杏橙视觉系统、深浅主题、响应式布局与统一动效
-- `script.js`：主题、菜单、产品切换、流程进度、评分动画与购买问答
-- `assets/`：站点图标与产品图
+- `index.html`: semantic content, SEO, Open Graph and structured data
+- `styles.css`: apricot visual system, light and dark themes, responsive layout and shared motion
+- `script.js`: theme, menu, product switcher, order-path progress, rating animation and FAQ
+- `assets/`: site icon and product images
 
-## 发布
+## Deployment
 
-推送到 `JiaDuYin/JiaDuYin.github.io` 的 `main` 分支后，GitHub Pages 自动发布到 <https://jiaduyin.github.io/>。
+Pushing to the `main` branch of `JiaDuYin/JiaDuYin.github.io` publishes the site automatically through GitHub Pages at <https://jiaduyin.github.io/>.
