@@ -26,4 +26,6 @@ Open `http://localhost:4173/`.
 
 ## Deployment
 
-Pushing to the `main` branch of `JiaDuYin/JiaDuYin.github.io` publishes the site automatically through GitHub Pages at <https://jiaduyin.github.io/>.
+The public site is published through Cloudflare Pages at <https://yaoshu.pages.dev/>. Pushing to the `main` branch of `JiaDuYin/JiaDuYin.github.io` continues to update the GitHub Pages mirror at <https://jiaduyin.github.io/>.
+
+Cloudflare Pages is deployed as a direct upload. Package the site files without the `.git` directory and upload the resulting archive from the Cloudflare Pages project.
